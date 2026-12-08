@@ -1,0 +1,2 @@
+class RegraNegocioError(ValueError):
+    pass
